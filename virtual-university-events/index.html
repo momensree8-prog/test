@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل فعاليات الجامعة الافتراضية - الرئيسية</title>
+    
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-calendar-alt"></i> دليل الفعاليات
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">كل الفعاليات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">عن الدليل</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">اتصل بنا</a>
+                    </li>
+                </ul>
+                <button class="btn btn-light btn-sm" onclick="toggleDarkMode()">
+                    <i class="fas fa-moon"></i> الوضع الليلي
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Featured Events Slider -->
+        <section class="container">
+            <h2 class="section-title">فعاليات بارزة هذا الأسبوع</h2>
+            <div id="featuredCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <!-- سيتم ملء السلايدر بواسطة JavaScript -->
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Quick Categories -->
+        <section class="container">
+            <h2 class="section-title">تصفح حسب التصنيف</h2>
+            <div class="text-center">
+                <a href="events.html?category=culture" class="btn badge-culture badge mx-2 mb-2">
+                    <i class="fas fa-palette"></i> ثقافة
+                </a>
+                <a href="events.html?category=sports" class="btn badge-sports badge mx-2 mb-2">
+                    <i class="fas fa-futbol"></i> رياضة
+                </a>
+                <a href="events.html?category=music" class="btn badge-music badge mx-2 mb-2">
+                    <i class="fas fa-music"></i> موسيقى
+                </a>
+                <a href="events.html?category=family" class="btn badge-family badge mx-2 mb-2">
+                    <i class="fas fa-users"></i> عائلي
+                </a>
+                <a href="events.html?category=tech" class="btn badge-tech badge mx-2 mb-2">
+                    <i class="fas fa-laptop-code"></i> تكنولوجيا
+                </a>
+            </div>
+        </section>
+
+        <!-- Latest Events -->
+        <section class="container">
+            <h2 class="section-title">أحدث الفعاليات</h2>
+            <div class="row" id="latestEventsGrid">
+                <!-- سيتم ملء الكروت بواسطة JavaScript -->
+            </div>
+            <div class="text-center mt-4">
+                <a href="events.html" class="btn btn-primary btn-lg">
+                    عرض كل الفعاليات <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-calendar-alt"></i> دليل الفعاليات</h5>
+                    <p class="text-white-50">منصتك الأولى لمتابعة جميع فعاليات الجامعة الافتراضية</p>
+                </div>
+                <div class="col-md-4 mb-4 footer-links">
+                    <h5>روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="events.html">الفعاليات</a></li>
+                        <li><a href="about.html">عن الدليل</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>تواصل معنا</h5>
+                    <div class="social-icons mb-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p class="text-white-50">
+                        <i class="fas fa-envelope"></i> info@virtualuni.edu<br>
+                        <i class="fas fa-phone"></i> +966 12 345 6789
+                    </p>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center text-white-50">
+                <p>&copy; 2024 دليل فعاليات الجامعة الافتراضية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+    
+    <script>
+        // عرض أحدث الفعاليات في الصفحة الرئيسية
+        document.addEventListener('DOMContentLoaded', function() {
+            const latestGrid = document.getElementById('latestEventsGrid');
+            if (latestGrid && typeof eventsData !== 'undefined') {
+                const latestEvents = eventsData.slice(0, 3);
+                latestEvents.forEach(event => {
+                    const badgeClass = `badge-${event.category}`;
+                    const categoryNames = {
+                        'culture': 'ثقافة',
+                        'sports': 'رياضة',
+                        'music': 'موسيقى',
+                        'family': 'عائلي',
+                        'tech': 'تكنولوجيا'
+                    };
+                    
+                    latestGrid.innerHTML += `
+                        <div class="col-md-6 col-lg-4 mb-4 fade-in">
+                            <div class="card h-100">
+                                <img src="${event.image}" class="card-img-top" alt="${event.title}">
+                                <div class="card-body">
+                                    <span class="badge ${badgeClass} mb-2">${categoryNames[event.category]}</span>
+                                    <h5 class="card-title">${event.title}</h5>
+                                    <p class="card-text"><i class="far fa-calendar-alt"></i> ${event.date}</p>
+                                    <p class="card-text"><i class="far fa-clock"></i> ${event.time}</p>
+                                    <p class="card-text"><i class="fas fa-map-marker-alt"></i> ${event.location}</p>
+                                    <a href="event.html?id=${event.id}" class="btn btn-primary w-100">التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+        });
+    </script>
+</body>
+</html>

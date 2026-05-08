@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل الفعالية - دليل فعاليات الجامعة الافتراضية</title>
+    
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-calendar-alt"></i> دليل الفعاليات
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">كل الفعاليات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">عن الدليل</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">اتصل بنا</a>
+                    </li>
+                </ul>
+                <button class="btn btn-light btn-sm" onclick="toggleDarkMode()">
+                    <i class="fas fa-moon"></i> الوضع الليلي
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Event Details Section -->
+        <section class="container py-5">
+            <div class="row">
+                <!-- Event Image & Basic Info -->
+                <div class="col-lg-8 mb-4">
+                    <img id="eventImage" src="" alt="صورة الفعالية" class="img-fluid rounded-3 shadow w-100" style="max-height: 400px; object-fit: cover;">
+                    
+                    <div class="card mt-4 shadow-sm">
+                        <div class="card-body">
+                            <h2 id="eventTitle" class="card-title h3 mb-3"></h2>
+                            
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-4">
+                                    <div class="d-flex align-items-center">
+                                        <i class="far fa-calendar-alt fs-4 text-primary ms-2"></i>
+                                        <div>
+                                            <small class="text-muted">التاريخ</small>
+                                            <p id="eventDate" class="mb-0 fw-bold"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="d-flex align-items-center">
+                                        <i class="far fa-clock fs-4 text-primary ms-2"></i>
+                                        <div>
+                                            <small class="text-muted">الوقت</small>
+                                            <p id="eventTime" class="mb-0 fw-bold"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-map-marker-alt fs-4 text-primary ms-2"></i>
+                                        <div>
+                                            <small class="text-muted">المكان</small>
+                                            <p id="eventLocation" class="mb-0 fw-bold"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <span id="eventCategory" class="badge badge-culture mb-3"></span>
+                            
+                            <hr>
+                            
+                            <h4 class="mb-3"><i class="fas fa-info-circle"></i> وصف الفعالية</h4>
+                            <p id="eventDescription" class="text-muted lead"></p>
+                            
+                            <!-- Action Buttons -->
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-4">
+                                <button class="btn btn-primary btn-lg" onclick="addToCalendar()">
+                                    <i class="fas fa-calendar-plus"></i> أضف للتقويم
+                                </button>
+                                <button class="btn btn-secondary btn-lg" onclick="shareEvent()">
+                                    <i class="fas fa-share-alt"></i> شارك
+                                </button>
+                                <button class="btn btn-outline-primary btn-lg" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                                    <i class="fas fa-ticket-alt"></i> احجز مقعدك
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Map Placeholder -->
+                    <div class="card mt-4 shadow-sm">
+                        <div class="card-body">
+                            <h4 class="card-title mb-3"><i class="fas fa-map"></i> الموقع</h4>
+                            <img src="https://picsum.photos/seed/map/800/300" alt="خريطة الموقع" class="img-fluid rounded w-100">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <!-- Quick Info Card -->
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title mb-3"><i class="fas fa-lightbulb"></i> معلومات سريعة</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check-circle text-success ms-2"></i> دخول مجاني</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success ms-2"></i> متاح للجميع</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success ms-2"></i> مواقف متوفرة</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success ms-2"></i> خدمة واي فاي</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Organizer -->
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title mb-3"><i class="fas fa-headset"></i> تواصل مع المنظم</h5>
+                            <p class="text-muted small">للاستفسارات حول هذه الفعالية</p>
+                            <a href="contact.html" class="btn btn-outline-primary w-100 mb-2">
+                                <i class="fas fa-envelope"></i> أرسل رسالة
+                            </a>
+                            <a href="tel:+966123456789" class="btn btn-outline-secondary w-100">
+                                <i class="fas fa-phone"></i> اتصل الآن
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Related Events -->
+            <div class="mt-5">
+                <h3 class="section-title">فعاليات ذات صلة</h3>
+                <div class="row" id="relatedEventsGrid">
+                    <!-- سيتم ملء الكروت بواسطة JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-ticket-alt"></i> حجز مقعد في الفعالية</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="bookingForm">
+                        <div class="mb-3">
+                            <label class="form-label">الاسم الكامل</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">البريد الإلكتروني</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">عدد المقاعد</label>
+                            <select class="form-select">
+                                <option>1</option>
+                                <option>2</option>
+                                <option>3</option>
+                                <option>4</option>
+                                <option>5+</option>
+                            </select>
+                        </div>
+                        <div id="bookingAlert"></div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إلغاء</button>
+                    <button type="button" class="btn btn-primary" onclick="submitBooking()">تأكيد الحجز</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-calendar-alt"></i> دليل الفعاليات</h5>
+                    <p class="text-white-50">منصتك الأولى لمتابعة جميع فعاليات الجامعة الافتراضية</p>
+                </div>
+                <div class="col-md-4 mb-4 footer-links">
+                    <h5>روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="events.html">الفعاليات</a></li>
+                        <li><a href="about.html">عن الدليل</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>تواصل معنا</h5>
+                    <div class="social-icons mb-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p class="text-white-50">
+                        <i class="fas fa-envelope"></i> info@virtualuni.edu<br>
+                        <i class="fas fa-phone"></i> +966 12 345 6789
+                    </p>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center text-white-50">
+                <p>&copy; 2024 دليل فعاليات الجامعة الافتراضية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+    
+    <script>
+        // إضافة للتقويم (وهمي)
+        function addToCalendar() {
+            const eventTitle = document.getElementById('eventTitle').textContent;
+            alert(`تمت إضافة "${eventTitle}" إلى تقويمك!`);
+        }
+        
+        // مشاركة الفعالية
+        function shareEvent() {
+            if (navigator.share) {
+                navigator.share({
+                    title: document.getElementById('eventTitle').textContent,
+                    text: 'انضم إلي في هذه الفعالية!',
+                    url: window.location.href
+                });
+            } else {
+                // نسخ الرابط للحافظة
+                navigator.clipboard.writeText(window.location.href);
+                alert('تم نسخ رابط الفعالية!');
+            }
+        }
+        
+        // تقديم الحجز
+        function submitBooking() {
+            const form = document.getElementById('bookingForm');
+            const alertContainer = document.getElementById('bookingAlert');
+            
+            if (form.checkValidity()) {
+                showAlert(alertContainer, 'success', 'تم تأكيد حجزك بنجاح! ستصلك تفاصيل الحجز عبر البريد الإلكتروني.');
+                setTimeout(() => {
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('bookingModal'));
+                    modal.hide();
+                    form.reset();
+                }, 2000);
+            } else {
+                form.reportValidity();
+            }
+        }
+        
+        // عرض رسائل التنبيه
+        function showAlert(container, type, message) {
+            container.innerHTML = `
+                <div class="alert alert-${type} alert-dismissible fade show" role="alert">
+                    <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
+                    ${message}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

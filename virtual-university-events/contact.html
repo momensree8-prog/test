@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - دليل فعاليات الجامعة الافتراضية</title>
+    
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-calendar-alt"></i> دليل الفعاليات
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">كل الفعاليات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">عن الدليل</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">اتصل بنا</a>
+                    </li>
+                </ul>
+                <button class="btn btn-light btn-sm" onclick="toggleDarkMode()">
+                    <i class="fas fa-moon"></i> الوضع الليلي
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Contact Section -->
+        <section class="container py-5">
+            <h2 class="section-title">تواصل معنا</h2>
+            
+            <div class="row g-4">
+                <!-- Contact Form -->
+                <div class="col-lg-7">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body p-4">
+                            <h4 class="card-title mb-4"><i class="fas fa-paper-plane text-primary"></i> أرسل لنا رسالة</h4>
+                            
+                            <!-- Alert Container -->
+                            <div id="formAlert"></div>
+                            
+                            <form id="contactForm">
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">
+                                        <i class="fas fa-user text-primary"></i> الاسم الكامل
+                                        <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="text" class="form-control" id="name" placeholder="أدخل اسمك الكامل" required>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">
+                                        <i class="fas fa-envelope text-primary"></i> البريد الإلكتروني
+                                        <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="email" class="form-control" id="email" placeholder="example@university.edu" required>
+                                    <div class="form-text">سنستخدم بريدك للتواصل معك فقط</div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">
+                                        <i class="fas fa-tag text-primary"></i> الموضوع
+                                    </label>
+                                    <select class="form-select" id="subject">
+                                        <option value="">اختر الموضوع...</option>
+                                        <option value="general">استفسار عام</option>
+                                        <option value="event">اقتراح فعالية</option>
+                                        <option value="technical">مشكلة تقنية</option>
+                                        <option value="partnership">شراكة وتعاون</option>
+                                        <option value="other">أخرى</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">
+                                        <i class="fas fa-comment-dots text-primary"></i> الرسالة
+                                        <span class="text-danger">*</span>
+                                    </label>
+                                    <textarea class="form-control" id="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+                                    <div class="form-text">الحد الأدنى: 10 أحرف</div>
+                                </div>
+                                
+                                <div class="d-grid gap-2">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="fas fa-send"></i> إرسال الرسالة
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Info Sidebar -->
+                <div class="col-lg-5">
+                    <!-- Contact Information -->
+                    <div class="card shadow-sm border-0 mb-4">
+                        <div class="card-body p-4">
+                            <h4 class="card-title mb-4"><i class="fas fa-address-book text-primary"></i> معلومات التواصل</h4>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-envelope fs-4 text-primary ms-3"></i>
+                                <div>
+                                    <h6 class="mb-1">البريد الإلكتروني</h6>
+                                    <p class="text-muted mb-0">info@virtualuni.edu</p>
+                                    <small class="text-muted">للرد خلال 24 ساعة</small>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-phone fs-4 text-primary ms-3"></i>
+                                <div>
+                                    <h6 class="mb-1">رقم الهاتف</h6>
+                                    <p class="text-muted mb-0">+966 12 345 6789</p>
+                                    <small class="text-muted">من الأحد إلى الخميس، 9 ص - 5 م</small>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-map-marker-alt fs-4 text-primary ms-3"></i>
+                                <div>
+                                    <h6 class="mb-1">العنوان</h6>
+                                    <p class="text-muted mb-0">الجامعة الافتراضية<br>المدينة الجامعية، المملكة العربية السعودية</p>
+                                </div>
+                            </div>
+                            
+                            <hr>
+                            
+                            <h6 class="mb-3"><i class="fas fa-share-alt text-primary"></i> تابعنا على</h6>
+                            <div class="social-icons">
+                                <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                                <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Quick Links -->
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body p-4">
+                            <h4 class="card-title mb-4"><i class="fas fa-question-circle text-primary"></i> أسئلة شائعة</h4>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <a href="#" class="text-decoration-none text-muted">
+                                        <i class="fas fa-chevron-left text-primary ms-2 small"></i>
+                                        كيف أقدم فعالية للنشر؟
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#" class="text-decoration-none text-muted">
+                                        <i class="fas fa-chevron-left text-primary ms-2 small"></i>
+                                        ما هي معايير قبول الفعاليات؟
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#" class="text-decoration-none text-muted">
+                                        <i class="fas fa-chevron-left text-primary ms-2 small"></i>
+                                        كم يستغرق نشر الفعالية؟
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#" class="text-decoration-none text-muted">
+                                        <i class="fas fa-chevron-left text-primary ms-2 small"></i>
+                                        هل الخدمة مجانية؟
+                                    </a>
+                                </li>
+                            </ul>
+                            <a href="about.html" class="btn btn-outline-primary w-100 mt-2">
+                                <i class="fas fa-info-circle"></i> المزيد من المعلومات
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Map Section -->
+            <div class="mt-5">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body p-0">
+                        <img src="https://picsum.photos/seed/mapcontact/1200/400" alt="خريطة الموقع" class="img-fluid rounded w-100">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-calendar-alt"></i> دليل الفعاليات</h5>
+                    <p class="text-white-50">منصتك الأولى لمتابعة جميع فعاليات الجامعة الافتراضية</p>
+                </div>
+                <div class="col-md-4 mb-4 footer-links">
+                    <h5>روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="events.html">الفعاليات</a></li>
+                        <li><a href="about.html">عن الدليل</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>تواصل معنا</h5>
+                    <div class="social-icons mb-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p class="text-white-50">
+                        <i class="fas fa-envelope"></i> info@virtualuni.edu<br>
+                        <i class="fas fa-phone"></i> +966 12 345 6789
+                    </p>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center text-white-50">
+                <p>&copy; 2024 دليل فعاليات الجامعة الافتراضية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

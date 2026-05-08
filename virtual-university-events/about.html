@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن الدليل - دليل فعاليات الجامعة الافتراضية</title>
+    
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-calendar-alt"></i> دليل الفعاليات
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">كل الفعاليات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">عن الدليل</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">اتصل بنا</a>
+                    </li>
+                </ul>
+                <button class="btn btn-light btn-sm" onclick="toggleDarkMode()">
+                    <i class="fas fa-moon"></i> الوضع الليلي
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section class="container py-5">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <h2 class="section-title text-end">عن دليل الفعاليات</h2>
+                    <p class="lead text-muted mb-4">
+                        منصتك الشاملة لاكتشاف ومتابعة جميع فعاليات الجامعة الافتراضية في مكان واحد
+                    </p>
+                    <p class="text-muted">
+                        تأسس دليل فعاليات الجامعة الافتراضية بهدف تسهيل وصول الطلاب وأعضاء هيئة التدريس والمجتمع الجامعي 
+                        إلى جميع الفعاليات والأنشطة التي تقام في الجامعة. نسعى من خلال هذه المنصة إلى تعزيز المشاركة 
+                        المجتمعية وإثراء الحياة الجامعية بأنشطة متنوعة ومفيدة.
+                    </p>
+                    <div class="row g-3 mt-4">
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-eye fs-1 text-primary mb-3"></i>
+                                    <h5 class="card-title">رؤيتنا</h5>
+                                    <p class="card-text small text-muted">
+                                        أن نكون الوجهة الأولى لكل من يبحث عن الفعاليات الجامعية
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-bullseye fs-1 text-primary mb-3"></i>
+                                    <h5 class="card-title">رسالتنا</h5>
+                                    <p class="card-text small text-muted">
+                                        توفير منصة شاملة وسهلة الاستخدام لعرض جميع فعاليات الجامعة
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://picsum.photos/seed/about/600/400" alt="عن الدليل" class="img-fluid rounded-3 shadow">
+                </div>
+            </div>
+            
+            <!-- Values Section -->
+            <div class="row g-4 mb-5">
+                <div class="col-12">
+                    <h3 class="section-title">قيمنا الأساسية</h3>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-3">
+                        <div class="card-body">
+                            <i class="fas fa-users fs-2 text-primary mb-3"></i>
+                            <h5 class="card-title">المجتمعية</h5>
+                            <p class="card-text small text-muted">نؤمن بقوة المجتمع الجامعي المتحد</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-3">
+                        <div class="card-body">
+                            <i class="fas fa-lightbulb fs-2 text-primary mb-3"></i>
+                            <h5 class="card-title">الابتكار</h5>
+                            <p class="card-text small text-muted">نسعى دائماً لتطوير خدماتنا</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-3">
+                        <div class="card-body">
+                            <i class="fas fa-check-circle fs-2 text-primary mb-3"></i>
+                            <h5 class="card-title">الجودة</h5>
+                            <p class="card-text small text-muted">نلتزم بأعلى معايير الجودة</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-3">
+                        <div class="card-body">
+                            <i class="fas fa-handshake fs-2 text-primary mb-3"></i>
+                            <h5 class="card-title">الشفافية</h5>
+                            <p class="card-text small text-muted">نعمل بوضوح ومصداقية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Team Section -->
+        <section class="container py-5 bg-light rounded-3">
+            <h3 class="section-title">فريق العمل</h3>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <img src="https://picsum.photos/seed/team1/200/200" class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px; object-fit: cover;" alt="عضو الفريق">
+                        <div class="card-body">
+                            <h5 class="card-title">أحمد محمد</h5>
+                            <p class="card-text text-primary small">مدير المشروع</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <img src="https://picsum.photos/seed/team2/200/200" class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px; object-fit: cover;" alt="عضو الفريق">
+                        <div class="card-body">
+                            <h5 class="card-title">فاطمة علي</h5>
+                            <p class="card-text text-primary small">مصممة الواجهات</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <img src="https://picsum.photos/seed/team3/200/200" class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px; object-fit: cover;" alt="عضو الفريق">
+                        <div class="card-body">
+                            <h5 class="card-title">محمد سعيد</h5>
+                            <p class="card-text text-primary small">مطور الويب</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <img src="https://picsum.photos/seed/team4/200/200" class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px; object-fit: cover;" alt="عضو الفريق">
+                        <div class="card-body">
+                            <h5 class="card-title">نورة خالد</h5>
+                            <p class="card-text text-primary small">مسؤولة المحتوى</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Policies Section -->
+        <section class="container py-5">
+            <h3 class="section-title">سياسات النشر</h3>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title mb-3"><i class="fas fa-file-contract text-primary"></i> معايير تقديم الفعاليات</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-success ms-2"></i> يجب أن تكون الفعالية تابعة للجامعة أو معتمدة منها</li>
+                                <li class="mb-2"><i class="fas fa-check text-success ms-2"></i> تقديم تفاصيل كاملة عن الفعالية (تاريخ، وقت، مكان)</li>
+                                <li class="mb-2"><i class="fas fa-check text-success ms-2"></i> إرفاق صورة مناسبة للفعالية</li>
+                                <li class="mb-2"><i class="fas fa-check text-success ms-2"></i> تحديد التصنيف المناسب للفعالية</li>
+                                <li class="mb-2"><i class="fas fa-check text-success ms-2"></i> الالتزام بالآداب العامة والقيم الجامعية</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title mb-3"><i class="fas fa-clipboard-check text-primary"></i> عملية المراجعة والنشر</h5>
+                            <ol class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-clock text-primary ms-2"></i> مراجعة الطلب خلال 24-48 ساعة عمل</li>
+                                <li class="mb-2"><i class="fas fa-clock text-primary ms-2"></i> التحقق من صحة المعلومات المقدمة</li>
+                                <li class="mb-2"><i class="fas fa-clock text-primary ms-2"></i> التأكد من ملاءمة المحتوى للسياسات</li>
+                                <li class="mb-2"><i class="fas fa-clock text-primary ms-2"></i> نشر الفعالية بعد الموافقة</li>
+                                <li class="mb-2"><i class="fas fa-clock text-primary ms-2"></i> إشعار مقدم الطلب بنتيجة المراجعة</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Partners Section -->
+        <section class="container py-5">
+            <h3 class="section-title">شركاء النجاح</h3>
+            <div class="row g-4 text-center">
+                <div class="col-md-2 col-4">
+                    <div class="card border-0 shadow-sm p-3">
+                        <img src="https://picsum.photos/seed/partner1/100/100" class="img-fluid rounded" alt="شريك">
+                    </div>
+                </div>
+                <div class="col-md-2 col-4">
+                    <div class="card border-0 shadow-sm p-3">
+                        <img src="https://picsum.photos/seed/partner2/100/100" class="img-fluid rounded" alt="شريك">
+                    </div>
+                </div>
+                <div class="col-md-2 col-4">
+                    <div class="card border-0 shadow-sm p-3">
+                        <img src="https://picsum.photos/seed/partner3/100/100" class="img-fluid rounded" alt="شريك">
+                    </div>
+                </div>
+                <div class="col-md-2 col-4">
+                    <div class="card border-0 shadow-sm p-3">
+                        <img src="https://picsum.photos/seed/partner4/100/100" class="img-fluid rounded" alt="شريك">
+                    </div>
+                </div>
+                <div class="col-md-2 col-4">
+                    <div class="card border-0 shadow-sm p-3">
+                        <img src="https://picsum.photos/seed/partner5/100/100" class="img-fluid rounded" alt="شريك">
+                    </div>
+                </div>
+                <div class="col-md-2 col-4">
+                    <div class="card border-0 shadow-sm p-3">
+                        <img src="https://picsum.photos/seed/partner6/100/100" class="img-fluid rounded" alt="شريك">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-calendar-alt"></i> دليل الفعاليات</h5>
+                    <p class="text-white-50">منصتك الأولى لمتابعة جميع فعاليات الجامعة الافتراضية</p>
+                </div>
+                <div class="col-md-4 mb-4 footer-links">
+                    <h5>روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="events.html">الفعاليات</a></li>
+                        <li><a href="about.html">عن الدليل</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>تواصل معنا</h5>
+                    <div class="social-icons mb-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p class="text-white-50">
+                        <i class="fas fa-envelope"></i> info@virtualuni.edu<br>
+                        <i class="fas fa-phone"></i> +966 12 345 6789
+                    </p>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center text-white-50">
+                <p>&copy; 2024 دليل فعاليات الجامعة الافتراضية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
